@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serenity — Find Your Calm</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+
+  <header class="header">
+    <div class="logo">Serenity</div>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#practices">Practices</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A quiet space online</p>
+      <h1>Find your<br><span>calm</span></h1>
+      <p class="hero-text">Slow down. Breathe deeply. Return to yourself in a gentle, unhurried way.</p>
+      <button class="btn" id="breatheBtn">Begin Breathing</button>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-content">
+        <h2>A softer pace</h2>
+        <p>Serenity is a small digital sanctuary for moments of stillness. No noise, no pressure — just space to pause and reconnect with your breath.</p>
+      </div>
+    </section>
+
+    <section class="practices" id="practices">
+      <h2>Gentle practices</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">◉</div>
+          <h3>Breath</h3>
+          <p>Simple guided breathing to settle the mind and body.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">◇</div>
+          <h3>Stillness</h3>
+          <p>Short moments of quiet presence throughout your day.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">○</div>
+          <h3>Return</h3>
+          <p>Soft reminders to come back to yourself when life feels loud.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Stay connected</h2>
+      <p>Receive occasional notes of calm. No spam, ever.</p>
+      <form class="subscribe-form" id="subscribeForm">
+        <input type="email" placeholder="Your email" required>
+        <button type="submit" class="btn btn-small">Join</button>
+      </form>
+      <p class="form-message" id="formMessage"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with quiet intention · Serenity</p>
+  </footer>
+
+  <!-- Breathing overlay -->
+  <div class="breathing-overlay" id="breathingOverlay">
+    <div class="breathing-circle" id="breathingCircle"></div>
+    <p class="breathing-instruction" id="breathingText">Inhale</p>
+    <button class="close-btn" id="closeBreathing">Close</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
