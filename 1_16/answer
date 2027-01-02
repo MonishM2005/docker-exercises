@@ -1,0 +1,7 @@
+https://byebye-app-psi.vercel.app/
+
+I chose vercel to host my basic web-app.
+
+First I copied my app content from 1_15 exercise and renamed the Dockerfile as Dockerfile.vercel
+and configured my github repo for that particular project in vercel and deployed it.
+
